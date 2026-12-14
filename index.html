@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#54172d">
+<title>Al-Maleehah Islamic Academy</title>
+<meta name="description" content="Al-Maleehah Islamic Academy — Islamiyyah, Tahfiz, Qur'an memorization and Islamic education.">
+<style>
+:root{
+  --wine:#54172d;
+  --wine2:#35101e;
+  --gold:#c5a05a;
+  --cream:#fbf7ef;
+  --white:#fff;
+  --ink:#30272b;
+  --muted:#746970;
+  --line:#e9dfd1;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Georgia,"Times New Roman",serif;background:var(--cream);color:var(--ink);line-height:1.7}
+a{text-decoration:none}
+header{position:sticky;top:0;z-index:20;background:var(--wine2);border-bottom:2px solid var(--gold)}
+.nav{max-width:1200px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;color:white}
+.brand-mark{width:47px;height:47px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:25px}
+.brand strong{display:block;font-size:15px;letter-spacing:1px;line-height:1.4}
+.brand small{font:10px Arial,sans-serif;color:#e8d6b0;letter-spacing:2px}
+nav{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+nav a{font:12px Arial,sans-serif;color:white}
+nav a:hover{color:var(--gold)}
+.lang{border:0;background:var(--gold);color:#2b1720;padding:9px 13px;border-radius:4px;font-weight:bold;cursor:pointer}
+.hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#2d0d1a,#54172d 60%,#78503c);color:white;text-align:center;padding:90px 20px 85px}
+.hero:before,.hero:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #c5a05a44;transform:rotate(45deg)}
+.hero:before{left:-150px;top:10px}.hero:after{right:-150px;bottom:-100px}
+.hero-content{max-width:850px;margin:auto;position:relative;z-index:1}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#e5c98f}
+.hero h1{font-size:clamp(34px,6vw,60px);line-height:1.13;margin:16px 0}
+.hero p{max-width:700px;margin:0 auto 25px;color:#f1e7df;font-size:17px}
+.gold-line{width:85px;height:2px;background:var(--gold);margin:20px auto}
+.btn{display:inline-block;background:var(--gold);color:#2c1720;padding:12px 22px;border-radius:3px;font:bold 12px Arial,sans-serif}
+.btn:hover{background:#e3c783}
+section{padding:70px 20px}
+.container{max-width:1100px;margin:auto}
+.section-head{text-align:center;margin:0 auto 36px;max-width:760px}
+.section-head span{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#a17c40}
+.section-head h2{font-size:clamp(27px,4vw,36px);color:var(--wine);line-height:1.25;margin:7px 0}
+.section-head p{font:14px/1.8 Arial,sans-serif;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:25px;align-items:stretch}
+.panel{background:white;border:1px solid var(--line);padding:30px;box-shadow:0 10px 30px #35101e0a}
+.panel h3{font-size:23px;color:var(--wine);margin-bottom:12px}
+.panel p{font:14px/1.9 Arial,sans-serif;color:var(--muted)}
+.mission-card{background:var(--wine);color:white;padding:30px;border-top:4px solid var(--gold)}
+.mission-card h3{font-size:22px;color:#e8c987;margin-bottom:9px}
+.mission-card p{font:14px/1.8 Arial,sans-serif;color:#f1e6e9}
+.proprietor{background:#f1e9dd}
+.proprietor-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:38px;align-items:center;max-width:900px;margin:auto}
+.portrait-frame{background:white;padding:10px;border:1px solid #dfcba7;box-shadow:0 15px 35px #35101e18;max-width:340px;margin:auto}
+.portrait-frame img{display:block;width:100%;height:420px;object-fit:cover;object-position:center 20%}
+.proprietor-copy .eyebrow{color:#9b763b}
+.proprietor-copy h2{font-size:32px;color:var(--wine);line-height:1.2;margin:8px 0}
+.proprietor-copy h3{font:14px Arial,sans-serif;color:#9b763b;margin-bottom:18px}
+.proprietor-copy p{font:14px/1.9 Arial,sans-serif;color:var(--muted);margin-bottom:12px}
+.signature{font-style:italic;color:var(--wine);font-size:17px;margin-top:17px}
+.programmes{background:white}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.programme-card{padding:28px;background:var(--cream);border:1px solid var(--line);border-top:4px solid var(--gold)}
+.programme-card .num{font-size:28px;color:var(--gold)}
+.programme-card h3{font-size:23px;color:var(--wine);margin:7px 0}
+.programme-card p{font:14px/1.8 Arial,sans-serif;color:var(--muted)}
+.programme-card ul{padding-left:20px;margin-top:12px;font:13px/1.9 Arial,sans-serif;color:var(--muted)}
+.vision{background:var(--wine2);color:white}
+.vision .section-head h2{color:white}
+.vision .section-head p{color:#e3d3d8}
+.vision-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.vision-card{padding:28px;border:1px solid #c5a05a66;background:#ffffff08}
+.vision-card h3{font-size:23px;color:#e7c987;margin-bottom:10px}
+.vision-card p{font:14px/1.9 Arial,sans-serif;color:#f0e5e8}
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.value-card{text-align:center;padding:25px 18px;background:white;border:1px solid var(--line)}
+.value-card .symbol{font-size:30px;color:var(--gold)}
+.value-card h3{font-size:18px;color:var(--wine);margin:7px 0}
+.value-card p{font:13px/1.7 Arial,sans-serif;color:var(--muted)}
+.activities{background:#f1e9dd}
+.activity-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.activity{background:white;padding:23px;border-bottom:3px solid var(--gold)}
+.activity h3{color:var(--wine);font-size:18px;margin-bottom:7px}
+.activity p{font:13px/1.8 Arial,sans-serif;color:var(--muted)}
+.news{background:white}
+.news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.news-card{padding:23px;border:1px solid var(--line);border-left:4px solid var(--gold);background:var(--cream)}
+.news-card time{font:11px Arial,sans-serif;color:#9b763b;letter-spacing:1px}
+.news-card h3{font-size:20px;color:var(--wine);margin:7px 0}
+.news-card p{font:14px/1.8 Arial,sans-serif;color:var(--muted);white-space:pre-wrap}
+.empty{grid-column:1/-1;background:var(--cream);padding:28px;text-align:center;color:var(--muted);font:14px Arial,sans-serif}
+.admissions{background:var(--wine);color:white;text-align:center}
+.admissions h2{font-size:32px;margin-bottom:10px}
+.admissions p{font:14px/1.8 Arial,sans-serif;color:#f0e2e5;max-width:700px;margin:0 auto 22px}
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.contact-card{background:white;border:1px solid var(--line);padding:24px;text-align:center}
+.contact-card h3{color:var(--wine);margin-bottom:7px}
+.contact-card p{font:14px Arial,sans-serif;color:var(--muted)}
+.contact-card a{color:var(--wine);font-weight:bold}
+footer{background:var(--wine2);color:#e8d9df;text-align:center;padding:30px 15px;font:12px/1.8 Arial,sans-serif}
+footer strong{color:var(--gold);letter-spacing:1px}
+@media(max-width:760px){
+ .nav{justify-content:center}
+ nav{justify-content:center;gap:11px}
+ .about-grid,.proprietor-grid,.cards,.vision-grid,.news-list,.contact-grid{grid-template-columns:1fr}
+ .proprietor-grid{gap:25px}
+ .portrait-frame img{height:390px}
+ .values-grid,.activity-grid{grid-template-columns:1fr}
+ .hero{padding:65px 18px}
+ section{padding:52px 17px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="nav">
+  <a class="brand" href="#home">
+   <div class="brand-mark">۞</div>
+   <div><strong>AL-MALEEHAH</strong><small>ISLAMIC ACADEMY</small></div>
+  </a>
+  <nav>
+   <a href="#home" data-en="Home" data-ha="Gida">Home</a>
+   <a href="#about" data-en="About" data-ha="Game da Mu">About</a>
+   <a href="#proprietor" data-en="Proprietor" data-ha="Mamallaki">Proprietor</a>
+   <a href="#programmes" data-en="Programmes" data-ha="Tsare-tsare">Programmes</a>
+   <a href="#vision" data-en="Mission & Vision" data-ha="Manufa da Buri">Mission & Vision</a>
+   <a href="#news" data-en="School News" data-ha="Labarai">School News</a>
+   <a href="#contact" data-en="Contact" data-ha="Tuntuɓe Mu">Contact</a>
+  </nav>
+  <button class="lang" id="languageButton" onclick="toggleLanguage()">Hausa</button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="hero-content">
+  <div class="eyebrow" data-en="Welcome to our academy" data-ha="Barka da zuwa makarantar mu">Welcome to our academy</div>
+  <h1>AL-MALEEHAH ISLAMIC ACADEMY</h1>
+  <div class="gold-line"></div>
+  <p data-en="Nurturing Future Leaders Through Islamic Knowledge and Qur’an Memorization." data-ha="Tarbiyyantar da Shugabanni na Gobe ta Hanyar Ilimin Addinin Musulunci da Haddar Alƙur’ani.">Nurturing Future Leaders Through Islamic Knowledge and Qur’an Memorization.</p>
+  <a class="btn" href="#admissions" data-en="ADMISSION ENQUIRIES" data-ha="TAMBAYA GAME DA SHIGA MAKARANTA">ADMISSION ENQUIRIES</a>
+ </div>
+</section>
+
+<section id="about">
+ <div class="container">
+  <div class="section-head">
+   <span data-en="Who we are" data-ha="Su Waye Mu">Who we are</span>
+   <h2 data-en="About Our Academy" data-ha="Game da Makarantarmu">About Our Academy</h2>
+   <p data-en="Knowledge • Faith • Character" data-ha="Ilimi • Imani • Ɗabi’a">Knowledge • Faith • Character</p>
+  </div>
+  <div class="about-grid">
+   <div class="panel">
+    <h3 data-en="Learning with Purpose" data-ha="Koyo da Manufa">Learning with Purpose</h3>
+    <p data-en="Al-Maleehah Islamic Academy is committed to nurturing learners through Islamic education, Qur’anic learning and character development. We aim to provide an environment where students grow in knowledge, discipline, respect and good conduct." data-ha="Al-Maleehah Islamic Academy tana da burin tarbiyyantar da ɗalibai ta hanyar ilimin Musulunci, koyon Alƙur’ani da haɓaka ɗabi’a. Muna ƙoƙarin samar da yanayi da ɗalibai za su bunƙasa cikin ilimi, ladabi, girmamawa da kyawawan halaye.">Al-Maleehah Islamic Academy is committed to nurturing learners through Islamic education, Qur’anic learning and character development. We aim to provide an environment where students grow in knowledge, discipline, respect and good conduct.</p>
+   </div>
+   <div class="mission-card">
+    <h3 data-en="Our Educational Commitment" data-ha="Alƙawarinmu na Ilimi">Our Educational Commitment</h3>
+    <p data-en="To support students in developing a sound understanding of Islam, improving their Qur’an recitation and memorization, and practising good moral values in everyday life." data-ha="Taimaka wa ɗalibai su samu ingantaccen fahimtar Musulunci, su inganta karatun Alƙur’ani da haddarsa, tare da aiwatar da kyawawan ɗabi’u a rayuwarsu ta yau da kullum.">To support students in developing a sound understanding of Islam, improving their Qur’an recitation and memorization, and practising good moral values in everyday life.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="proprietor" id="proprietor">
+ <div class="container">
+  <div class="proprietor-grid">
+   <div class="portrait-frame">
+    <img src="proprietor.jpg" alt="Salis Ibrahim, Proprietor of Al-Maleehah Islamic Academy" onerror="this.alt='Proprietor photograph';this.style.background='#eadfce';">
+   </div>
+   <div class="proprietor-copy">
+    <div class="eyebrow" data-en="School leadership" data-ha="Shugabancin Makaranta">School leadership</div>
+    <h2 data-en="A Message from the Proprietor" data-ha="Saƙo Daga Mamallakin Makaranta">A Message from the Proprietor</h2>
+    <h3>SALIS IBRAHIM</h3>
+    <p data-en="Proprietor, Al-Maleehah Islamic Academy" data-ha="Mamallakin Al-Maleehah Islamic Academy">Proprietor, Al-Maleehah Islamic Academy</p>
+    <p data-en="Welcome to Al-Maleehah Islamic Academy. We believe that education should nurture both knowledge and character. Our commitment is to encourage learners to seek beneficial knowledge, value the Qur’an, practise good manners and become responsible members of society." data-ha="Barka da zuwa Al-Maleehah Islamic Academy. Mun yi imanin cewa ilimi ya kamata ya haɓaka ilimi da ɗabi’a. Alƙawarinmu shi ne ƙarfafa ɗalibai su nemi ilimi mai amfani, su daraja Alƙur’ani, su yi kyawawan halaye kuma su zama mutane masu kishin al’umma.">Welcome to Al-Maleehah Islamic Academy. We believe that education should nurture both knowledge and character. Our commitment is to encourage learners to seek beneficial knowledge, value the Qur’an, practise good manners and become responsible members of society.</p>
+    <p data-en="Thank you for being part of our educational journey." data-ha="Muna godiya da kasancewarku cikin tafiyar ilimi tare da mu.">Thank you for being part of our educational journey.</p>
+    <div class="signature">Salis Ibrahim</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="programmes" id="programmes">
+ <div class="container">
+  <div class="section-head">
+   <span data-en="Our learning pathways" data-ha="Hanyoyin Karatunmu">Our learning pathways</span>
+   <h2 data-en="Academic Programmes & Classes" data-ha="Shirye-shiryen Karatu da Azuzuwa">Academic Programmes & Classes</h2>
+   <p data-en="Our academy focuses on two core programmes." data-ha="Makarantarmu tana mai da hankali kan manyan shirye-shiryen karatu guda biyu.">Our academy focuses on two core programmes.</p>
+  </div>
+  <div class="cards">
+   <article class="programme-card">
+    <div class="num">01</div>
+    <h3>Islamiyyah</h3>
+    <p data-en="A structured Islamic learning programme designed to develop religious understanding and everyday practice." data-ha="Shirin karatun addinin Musulunci da aka tsara domin haɓaka fahimtar addini da aiwatar da shi a rayuwar yau da kullum.">A structured Islamic learning programme designed to develop religious understanding and everyday practice.</p>
+    <ul>
+     <li data-en="Qur’an and Tajweed" data-ha="Alƙur’ani da Tajwidi">Qur’an and Tajweed</li>
+     <li data-en="Hadith and Fiqh" data-ha="Hadisi da Fiƙihu">Hadith and Fiqh</li>
+     <li data-en="Tawheed and Islamic beliefs" data-ha="Tauhidi da Akidar Musulunci">Tawheed and Islamic beliefs</li>
+     <li data-en="Arabic language" data-ha="Harshen Larabci">Arabic language</li>
+     <li data-en="Seerah and Islamic manners" data-ha="Sira da Ɗabi’un Musulunci">Seerah and Islamic manners</li>
+    </ul>
+   </article>
+   <article class="programme-card">
+    <div class="num">02</div>
+    <h3>Tahfiz</h3>
+    <p data-en="A Qur’an memorization programme that encourages accurate recitation, regular revision and steady progress." data-ha="Shirin haddar Alƙur’ani da ke ƙarfafa ingantaccen karatu, maimaitawa akai-akai da ci gaba a hankali.">A Qur’an memorization programme that encourages accurate recitation, regular revision and steady progress.</p>
+    <ul>
+     <li data-en="Qur’an memorization" data-ha="Haddar Alƙur’ani">Qur’an memorization</li>
+     <li data-en="Daily recitation practice" data-ha="Aikin karatun Alƙur’ani na yau da kullum">Daily recitation practice</li>
+     <li data-en="Revision and retention" data-ha="Maimaitawa da riƙe hadda">Revision and retention</li>
+     <li data-en="Tajweed improvement" data-ha="Inganta Tajwidi">Tajweed improvement</li>
+     <li data-en="Memorization guidance" data-ha="Jagorancin haddar Alƙur’ani">Memorization guidance</li>
+    </ul>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="vision" id="vision">
+ <div class="container">
+  <div class="section-head">
+   <span data-en="Our direction" data-ha="Manufarmu">Our direction</span>
+   <h2 data-en="Our Mission & Vision" data-ha="Manufarmu da Burinmu">Our Mission & Vision</h2>
+   <p data-en="The principles that guide our educational purpose." data-ha="Ka'idojin da ke jagorantar manufar karatunmu.">The principles that guide our educational purpose.</p>
+  </div>
+  <div class="vision-grid">
+   <div class="vision-card">
+    <h3 data-en="Our Mission" data-ha="Manufarmu">Our Mission</h3>
+    <p data-en="To provide meaningful Islamic education, promote Qur’anic literacy and memorization, and nurture learners with knowledge, discipline, sincerity and excellent character." data-ha="Samar da ingantaccen ilimin Musulunci, haɓaka karatun Alƙur’ani da haddarsa, tare da tarbiyyantar da ɗalibai masu ilimi, ladabi, ikhlasi da kyawawan ɗabi’u.">To provide meaningful Islamic education, promote Qur’anic literacy and memorization, and nurture learners with knowledge, discipline, sincerity and excellent character.</p>
+   </div>
+   <div class="vision-card">
+    <h3 data-en="Our Vision" data-ha="Burinmu">Our Vision</h3>
+    <p data-en="To become a trusted centre of Islamic learning that inspires a generation of knowledgeable, Qur’an-conscious, morally upright and community-minded individuals." data-ha="Zama amintacciyar cibiyar koyon ilimin Musulunci wadda za ta zaburar da al'umma masu ilimi, masu daraja Alƙur’ani, kyawawan ɗabi’u da kishin al’umma.">To become a trusted centre of Islamic learning that inspires a generation of knowledgeable, Qur’an-conscious, morally upright and community-minded individuals.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="values">
+ <div class="container">
+  <div class="section-head">
+   <span data-en="What we stand for" data-ha="Abubuwan da Muke Ɗauka da Muhimmanci">What we stand for</span>
+   <h2 data-en="Our Core Values" data-ha="Muhimman Ɗabi'unmu">Our Core Values</h2>
+  </div>
+  <div class="values-grid">
+   <div class="value-card"><div class="symbol">۞</div><h3 data-en="Faith" data-ha="Imani">Faith</h3><p data-en="Building a strong connection with Islamic teachings." data-ha="Gina kyakkyawar alaƙa da koyarwar Musulunci.">Building a strong connection with Islamic teachings.</p></div>
+   <div class="value-card"><div class="symbol">✦</div><h3 data-en="Knowledge" data-ha="Ilimi">Knowledge</h3><p data-en="Encouraging beneficial learning and understanding." data-ha="Ƙarfafa neman ilimi mai amfani da fahimtarsa.">Encouraging beneficial learning and understanding.</p></div>
+   <div class="value-card"><div class="symbol">❖</div><h3 data-en="Good Character" data-ha="Kyawawan Ɗabi'u">Good Character</h3><p data-en="Promoting respect, honesty, discipline and kindness." data-ha="Ƙarfafa girmamawa, gaskiya, ladabi da tausayi.">Promoting respect, honesty, discipline and kindness.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="activities" id="activities">
+ <div class="container">
+  <div class="section-head">
+   <span data-en="Learning beyond lessons" data-ha="Koyo Fiye da Darussa">Learning beyond lessons</span>
+   <h2 data-en="Learning Activities" data-ha="Ayyukan Koyo">Learning Activities</h2>
+   <p data-en="Learning experiences that support confidence, understanding and personal development." data-ha="Ayyukan koyo da ke taimakawa wajen ƙarfafa yarda da kai, fahimta da ci gaban ɗalibi.">Learning experiences that support confidence, understanding and personal development.</p>
+  </div>
+  <div class="activity-grid">
+   <div class="activity"><h3 data-en="Qur’an Recitation" data-ha="Karatun Alƙur’ani">Qur’an Recitation</h3><p data-en="Developing correct recitation and confidence in reading the Holy Qur’an." data-ha="Inganta karatu da ƙarfafa gwiwa wajen karanta Alƙur’ani mai girma.">Developing correct recitation and confidence in reading the Holy Qur’an.</p></div>
+   <div class="activity"><h3 data-en="Memorization & Revision" data-ha="Hadda da Maimaitawa">Memorization & Revision</h3><p data-en="Encouraging consistency, revision habits and progress in Qur’an memorization." data-ha="Ƙarfafa dagewa, maimaitawa da ci gaba wajen haddar Alƙur’ani.">Encouraging consistency, revision habits and progress in Qur’an memorization.</p></div>
+   <div class="activity"><h3 data-en="Arabic & Islamic Studies" data-ha="Larabci da Karatun Addini">Arabic & Islamic Studies</h3><p data-en="Building understanding of Arabic and essential Islamic subjects." data-ha="Gina fahimtar harshen Larabci da muhimman darussan Musulunci.">Building understanding of Arabic and essential Islamic subjects.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="news" id="news">
+ <div class="container">
+  <div class="section-head">
+   <span data-en="Updates from our academy" data-ha="Sabbin Bayanai daga Makarantarmu">Updates from our academy</span>
+   <h2 data-en="School News & Announcements" data-ha="Labarai da Sanarwar Makaranta">School News & Announcements</h2>
+   <p data-en="Read important notices, school activities and verified achievements published by the academy." data-ha="Karanta muhimman sanarwa, ayyukan makaranta da nasarorin da makarantar ta tabbatar.">Read important notices, school activities and verified achievements published by the academy.</p>
+  </div>
+  <div class="news-list" id="announcementList">
+   <div class="empty">Loading announcements...</div>
+  </div>
+ </div>
+</section>
+
+<section class="admissions" id="admissions">
+ <div class="container">
+  <h2 data-en="Admissions & Enquiries" data-ha="Shiga Makaranta da Tambayoyi">Admissions & Enquiries</h2>
+  <p data-en="Interested in Islamiyyah or Tahfiz? Contact Al-Maleehah Islamic Academy to enquire about available admission opportunities and programme details." data-ha="Kuna sha'awar Islamiyyah ko Tahfiz? Ku tuntubi Al-Maleehah Islamic Academy domin tambaya game da damar shiga da bayanan shirye-shiryen karatu.">Interested in Islamiyyah or Tahfiz? Contact Al-Maleehah Islamic Academy to enquire about available admission opportunities and programme details.</p>
+  <a class="btn" href="https://wa.me/2347064600790" target="_blank" rel="noopener" data-en="ENQUIRE ON WHATSAPP" data-ha="TAMBAYA A WHATSAPP">ENQUIRE ON WHATSAPP</a>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="container">
+  <div class="section-head">
+   <span data-en="We are here to help" data-ha="Muna nan don taimakawa">We are here to help</span>
+   <h2 data-en="Contact Our Academy" data-ha="Tuntuɓi Makarantarmu">Contact Our Academy</h2>
+  </div>
+  <div class="contact-grid">
+   <div class="contact-card"><h3 data-en="Telephone" data-ha="Lambar Waya">Telephone</h3><p><a href="tel:07064600790">0706 460 0790</a></p></div>
+   <div class="contact-card"><h3>WhatsApp</h3><p><a href="https://wa.me/2347064600790" target="_blank" rel="noopener">0706 460 0790</a></p></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <strong>AL-MALEEHAH ISLAMIC ACADEMY</strong>
+ <p data-en="Knowledge • Faith • Character" data-ha="Ilimi • Imani • Ɗabi’a">Knowledge • Faith • Character</p>
+ <p>© <span id="year"></span> Al-Maleehah Islamic Academy. <span data-en="All rights reserved." data-ha="Dukkan haƙƙoƙi suna nan a kiyaye.">All rights reserved.</span></p>
+</footer>
+
+<script>
+let currentLanguage = "en";
+
+function toggleLanguage(){
+ currentLanguage = currentLanguage === "en" ? "ha" : "en";
+ document.documentElement.lang = currentLanguage;
+ document.querySelectorAll("[data-en][data-ha]").forEach(el=>{
+   el.textContent = el.dataset[currentLanguage];
+ });
+ document.getElementById("languageButton").textContent =
+   currentLanguage === "en" ? "Hausa" : "English";
+ renderAnnouncements(window.schoolAnnouncements || []);
+}
+
+function escapeHTML(value){
+ return String(value ?? "").replace(/[&<>"']/g,c=>({
+  "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+ })[c]);
+}
+
+function renderAnnouncements(items){
+ const list = document.getElementById("announcementList");
+ const valid = Array.isArray(items)
+  ? items.filter(x=>x && x.title && x.message)
+  : [];
+ if(!valid.length){
+  list.innerHTML = `<div class="empty">${
+   currentLanguage === "en"
+   ? "There are no announcements at the moment. Please check again later."
+   : "Babu sanarwa a yanzu. Ku sake dubawa daga baya."
+  }</div>`;
+  return;
+ }
+ valid.sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));
+ list.innerHTML = valid.map(item=>{
+  const title = currentLanguage === "ha" && item.title_ha ? item.title_ha : item.title;
+  const message = currentLanguage === "ha" && item.message_ha ? item.message_ha : item.message;
+  return `<article class="news-card">
+   <time>${escapeHTML(item.date || "")}</time>
+   <h3>${escapeHTML(title)}</h3>
+   <p>${escapeHTML(message)}</p>
+  </article>`;
+ }).join("");
+}
+
+async function loadAnnouncements(){
+ try{
+  const response = await fetch("./announcements.json?v="+Date.now());
+  if(!response.ok) throw new Error("Unable to load announcements");
+  const data = await response.json();
+  window.schoolAnnouncements = Array.isArray(data.announcements) ? data.announcements : [];
+  renderAnnouncements(window.schoolAnnouncements);
+ }catch(error){
+  window.schoolAnnouncements = [];
+  renderAnnouncements([]);
+ }
+}
+
+document.getElementById("year").textContent = new Date().getFullYear();
+loadAnnouncements();
+</script>
+</body>
+</html>
